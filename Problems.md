@@ -23,7 +23,19 @@ While the current build system works, it leaves a lot to be desired. Namely:
 Ideally, all of these things should be automated - i.e. integrated into each build. What would be *really* nice is something like:
 
     make all
-    # generates object files, actual archive file, unit tests, memory checks (ASan), fuzz tests, etc.
+    # generates object files, actual archive file, unit tests,
+    # memory checks (ASan), fuzz tests, etc.
+
+
 
 ## Solution ##
- - potentially rewrite the unit testing framework (ideally have individual C source files per function, organised under directories for each component)
+ - potentially rewrite the unit testing framework
+   - each function has its own C pair of C source files (`.h` and `.c`)
+   - each function is organised under its component
+     - e.g. 
+       - `list/`
+         - `list_init.h`
+         - `list_init.c`
+         - `list_free.h`
+         - `list_free.c`
+         - ...
