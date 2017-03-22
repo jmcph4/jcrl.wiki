@@ -9,3 +9,21 @@ However, this can inflate code using JCRL by quite a bit. Not only is this bad f
 - Define a special function that would condense common error checking down into a single line
 
 The first option seems like the better of the two as macros are quite flexible and don't pollute the function namespace (like the second option).
+
+# Build System #
+## Problem ##
+While the current build system works, it leaves a lot to be desired. Namely:
+
+ - inconsistent outputs for different versions of GCC
+ - difficult to automate unit testing (despite them existing)
+ - no sort of memory checking
+ - no fuzz testing
+ - no distinction between debug builds, release builds, etc.
+
+Ideally, all of these things should be automated - i.e. integrated into each build. What would be *really* nice is something like:
+
+    make all
+    # generates object files, actual archive file, unit tests, memory checks (ASan), fuzz tests, etc.
+
+## Solution ##
+ - potentially rewrite the unit testing framework (ideally have individual C source files per function, organised under directories for each component)
