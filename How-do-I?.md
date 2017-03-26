@@ -1,11 +1,14 @@
 # Build it #
 For release build (optimised, no debug symbols, just library archive file):
+
     make
 
 For development build (unoptimised, debug symbols, unit tests, ASan):
+    
     make debug
 
 For ease of use while writing code, 
+    
     ./tools/build.sh # from project root
 
 # Use a list #
