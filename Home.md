@@ -18,3 +18,7 @@ Furthermore, the project serves a more personal purpose: to learn about the fund
 
 While there are other solutions that are more battle hardened than JCRL, I hope it provides at least some utility.
 
+## How? ##
+JCRL originally started development on Windows 7 with MinGW32 environment and Git. [Development very recently switched to a more *nix development environment with major improvements to the build system](https://github.com/jmcph4/jcrl/commit/2a81c54c531862dc52ce8143c601973e59dc1cd9). Now modern memory debugging and checking tools are integrated into the buildchain, allowing JCRL to be more secure and standards compliant. 
+
+See the [README](https://github.com/jmcph4/jcrl/blob/master/README.md) or [this wiki page](https://github.com/jmcph4/jcrl/wiki/How-do-I%3F) for build instructions.
