@@ -15,10 +15,10 @@ The first option seems like the better of the two as macros are quite flexible a
 While the current build system works, it leaves a lot to be desired. Namely:
 
  - inconsistent outputs for different versions of GCC
- - difficult to automate unit testing (despite them existing)
- - no sort of memory checking
+ - (FIXED) difficult to automate unit testing (despite them existing)
+ - (FIXED) no sort of memory checking
  - no fuzz testing
- - no distinction between debug builds, release builds, etc.
+ - (FIXED) no distinction between debug builds, release builds, etc.
 
 Ideally, all of these things should be automated - i.e. integrated into each build. What would be *really* nice is something like:
 
